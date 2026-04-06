@@ -1,0 +1,6 @@
+@use '../utilities/variables' as v; 
+
+body {
+    font-family: v.$font-base;
+    background-color: #f9fafb;
+}

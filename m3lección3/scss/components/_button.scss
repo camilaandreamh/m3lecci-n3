@@ -1,0 +1,13 @@
+@use '../utilities/variables' as v;
+
+.button{
+    padding: 10px 20px;
+    background-color: v.$primary-color;
+    color: white;
+    border: none;
+    cursor: pointer;
+
+    &:hover{
+        background-color: darken(v.$primary-color,10%);
+    }
+    }

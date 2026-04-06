@@ -1,0 +1,11 @@
+@use '../utilities/mixins'; 
+@use '../utilities/variables'; 
+
+.header {
+    @include mixins.flex-center; 
+    height: 80px;
+    background-color: variables.$primary-color;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    border-bottom: 2px solid variables.$secundary-color;
+    color: white;
+}
